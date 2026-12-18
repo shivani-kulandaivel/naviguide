@@ -2,11 +2,6 @@
 
 A local web app that, based on your interests and experience, reads your calendar, uses Gemini Flash to suggest activities and restaurants nearby, and uses the Google Calendar API to autonomously add events to your calendar.
 
-## Setup (2 minutes)
-## made changes
-## Celine
-
-#yayay
 ### Option A — VS Code Live Server (recommended)
 1. Open this folder in VS Code
 2. Install the **Live Server** extension (by Ritwick Dey)
@@ -49,13 +44,6 @@ Your key is stored in your browser's localStorage — never sent anywhere except
 ---
 
 ## Connecting real data (next steps)
-
-### Google Calendar
-Replace the seed events in `src/data/store.js` with a real Google Calendar API call:
-```
-GET https://www.googleapis.com/calendar/v3/calendars/primary/events
-Authorization: Bearer YOUR_OAUTH_TOKEN
-```
 
 ### Mapping stack (no API key needed)
 - **Map tiles:** [CARTO Light](https://carto.com/attribution) via Leaflet
