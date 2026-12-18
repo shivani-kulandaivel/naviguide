@@ -1,6 +1,6 @@
-# Naviguide — Travel Habit Tracker
+# Naviguide
 
-A local web app that tracks your travel habits, reads your calendar, and uses Gemini Flash to suggest optimized routes and nearby places.
+A local web app that, based on your interests and experience, reads your calendar, uses Gemini Flash to suggest activities and restaurants nearby, and uses the Google Calendar API to autonomously add events to your calendar.
 
 ## Setup (2 minutes)
 ## made changes
